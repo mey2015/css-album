@@ -1,0 +1,81 @@
+
+
+  /* .myDiv {
+   text-align: justify;
+   text-align-last: auto;
+   text-align: justify;
+   text-align-last: auto;
+    } */
+   input.Button { /*🟢กล่องตัวเลขปุ่ม*/
+   width: 50px;
+   padding: 40px;
+   cursor: pointer;
+   font-weight: bold;
+   font-size: 130%;
+   padding: 3px 1px;
+   background: #282b2b;
+   color: #FFFFFF;
+   border: 1px solid #CCCCCC;
+   border-radius: 10px;
+   -moz-box-shadow:: 4px 4px 5px #CCCCCC;
+   -webkit-box-shadow:: 4px 4px 5px #CCCCCC;
+   box-shadow:: 4px 4px 5px #CCCCCC;
+   border: 1px solid #486285;
+   border-radius: 7px;
+   }
+   input.Button:hover {
+   color: #FFFFFF;
+   background: #006633;
+   border: 1px solid #FFFFFF;
+   -moz-box-shadow:: 4px 4px 5px #CCCCCC;
+   -webkit-box-shadow:: 4px 4px 5px #CCCCCC;
+   box-shadow:: 4px 4px 5px #CCCCCC;
+   } 
+   /**/input.Button1 {
+   width: 50px;
+   padding: 40px;
+   cursor: pointer;
+   font-weight: bold;
+   font-size: 130%;
+   padding: 3px 1px;
+   background: #282b2b;
+   color: #6eeb44;
+   border: 1px solid #CCCCCC;
+   border-radius: 10px;
+   -moz-box-shadow:: 4px 4px 5px #CCCCCC;
+   -webkit-box-shadow:: 4px 4px 5px #CCCCCC;
+   box-shadow:: 4px 4px 5px #CCCCCC;
+    border: 1px solid #486285;
+    border-radius: 7px;
+   }
+   input.Button1:hover {
+   color: #FFFFFF;
+   background: #006633;
+   border: 1px solid #FFFFFF;
+   -moz-box-shadow:: 4px 4px 5px #CCCCCC;
+   -webkit-box-shadow:: 4px 4px 5px #CCCCCC;
+   box-shadow:: 4px 4px 5px #CCCCCC;
+   } 
+    /**🟢ปุ่ม messenger Facebook**/
+   .chatbutton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #f7f6f4;
+    border: none;
+    color: #222529;
+    padding: 5px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition-duration: 0.4s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .chatbutton:hover {
+     background-color: #eee;
+    }  /***********🔴สิ้นสุดปุ่ม messenger Facebook *************************************/
+
+
